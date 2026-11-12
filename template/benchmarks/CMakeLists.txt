@@ -1,4 +1,4 @@
-﻿# Benchmark entry point. This directory is copied and add_subdirectory()'d
+# Benchmark entry point. This directory is copied and add_subdirectory()'d
 # only when project.toml sets benchmark_enabled = true.
 #
 # Benchmarks use the vcpkg-provided Google Benchmark port. When VCPKG_ROOT or

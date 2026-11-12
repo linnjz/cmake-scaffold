@@ -1,4 +1,4 @@
-﻿# Compiler and linker options for one target.
+# Compiler and linker options for one target.
 #
 # Official documentation for the MSVC option set:
 # https://learn.microsoft.com/en-us/cpp/build/reference/analyze-code-analysis

@@ -1,4 +1,4 @@
-﻿# Test entry point. This directory is copied and add_subdirectory()'d only
+# Test entry point. This directory is copied and add_subdirectory()'d only
 # when project.toml sets test_enabled = true; the root CMakeLists.txt then
 # injects include(CTest) + enable_testing().
 #

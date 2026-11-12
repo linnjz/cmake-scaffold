@@ -1,4 +1,4 @@
-﻿cmake_minimum_required(VERSION 3.30)
+cmake_minimum_required(VERSION 3.30)
 
 # All include() calls resolve through cmake/. ImportStd.cmake has to run before
 # project(): it sets CMAKE_EXPERIMENTAL_CXX_IMPORT_STD, which must be in place

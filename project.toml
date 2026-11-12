@@ -25,14 +25,14 @@ benchmark_enabled = false
 name = ""
 version = "1.0.0"
 description = ""
-target_type = "EXE" # EXE | STATIC | SHARED 
+target_type = "EXE" # EXE | STATIC | SHARED
 win32_executable = false
 macos_bundle = false
 
 [presets]
 binary_dir = "${sourceDir}/out/build/${presetName}"
 architecture = "x64"               # "x64", "x86", "arm", "arm64" (also feeds intelliSenseMode)
-generator = "Ninja"                # See https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html               
+generator = "Ninja"                # See https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html
 msvc_runtime_mode = "MD"           # "MD", "MT"
 msvc_toolset = "v145"              # See https://cmake.com.cn/cmake/help/latest/variable/MSVC_VERSION.html#variable:MSVC_VERSION
 use_sanitizers = false

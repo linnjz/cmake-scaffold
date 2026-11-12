@@ -1,4 +1,4 @@
-﻿project(math
+project(math
     VERSION 1.0.0
     LANGUAGES CXX
 )
@@ -16,7 +16,7 @@ target_sources(math PRIVATE
 )
 
 # math is just a plain static library and does not import std itself; the std module is
-# compiled centrally by the main target (see cmake/ImportStd.cmake). 
+# compiled centrally by the main target (see cmake/ImportStd.cmake).
 # Enabling it again here would cause the same std module to be compiled by two targets.
 include(CompilerOptions)
 scaffold_configure_target(${PROJECT_NAME})

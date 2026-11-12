@@ -1,4 +1,4 @@
-﻿# https://tqfx.org/clang-format/BasedOnStyle/?h=basedonstyle
+# https://tqfx.org/clang-format/BasedOnStyle/?h=basedonstyle
 # https://clang.llvm.org/docs/ClangFormatStyleOptions.html
 ---
 # start
@@ -55,7 +55,7 @@ SortUsingDeclarations: Lexicographic        # Never\Lexicographic\LexicographicN
 
 QualifierAlignment: Custom                  # 将限定符放在哪一边：Left, Right, Custom
 # 自定义限定符的排序（仅当 QualifierAlignment 为 Custom 时有效）
-QualifierOrder: ['friend', 'inline', 'static', 'constexpr', 'restrict', 'type', 'const', 'volatile']  
+QualifierOrder: ['friend', 'inline', 'static', 'constexpr', 'restrict', 'type', 'const', 'volatile']
 
 # end
 AlignArrayOfStructures: Left                # 结构体数组对齐方式
@@ -105,7 +105,7 @@ Cpp11BracedListStyle: false                 # 去除 C++11 列表初始化的大
 DeriveLineEnding: true                      # 自动推断行尾
 # DerivePointerAlignment: true # 如果为 true PointerAlignment 仅用作后备。
 
-EmptyLineAfterAccessModifier: Never			# 访问修饰符后空行
+EmptyLineAfterAccessModifier: Never         # 访问修饰符后空行
 EmptyLineBeforeAccessModifier: Always       # 访问修饰符前空行
 FixNamespaceComments: true                  # 自动在命名空间末尾添加注释
 

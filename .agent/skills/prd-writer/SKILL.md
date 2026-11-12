@@ -9,7 +9,7 @@ description: >-
   perspectives, confirming page structure and navigation, outputting a concise
   concept PRD for alignment, freezing scope, then generating an
   implementation-ready PRD with flows, states, fields, copy, and exception
-  handling. 
+  handling.
 ---
 
 # PRD Writer
